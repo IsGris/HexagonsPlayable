@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c09a950964cbff448a65ff31b6b9640a, type: 3}
+  m_Name: TilemapConfig
+  m_EditorClassIdentifier: 
+  ColoredTiles:
+  - Color: 4
+    Prefab: {fileID: 953697662692383912, guid: a1c57dae332f5444f883cbe282fff633, type: 3}
+  - Color: 1
+    Prefab: {fileID: 7040994496451919216, guid: 87094b1781bc0e148b3ab1814a11efda, type: 3}
+  - Color: 2
+    Prefab: {fileID: 7040994496451919216, guid: 17e6ae176789fa248ab2cb5b8933818e, type: 3}
+  - Color: 3
+    Prefab: {fileID: 7040994496451919216, guid: 44b84ff90b98d8a4db1e57e4535b74e6, type: 3}
+  - Color: 5
+    Prefab: {fileID: 7040994496451919216, guid: b5fd310e2f0161140b24cb224c0cfa8d, type: 3}
+  - Color: 6
+    Prefab: {fileID: 7040994496451919216, guid: c032db47205995a4ca0bbab9391bbdd6, type: 3}
+  - Color: 7
+    Prefab: {fileID: 7040994496451919216, guid: 176888195a8cb364eb4e2030227af34b, type: 3}
+  BaseTilePrefab: {fileID: 1956266708539624748, guid: 85f929496d08f2a45822db805f7d32e1, type: 3}
+  SpawnablePlayerTiles:
+  - {fileID: 11400000, guid: 930a7d13663e9c149ba99f9809f79603, type: 2}
+  - {fileID: 11400000, guid: 1bde371aa0276614cb771bbd10c2bc41, type: 2}
+  - {fileID: 11400000, guid: d9b4466dfc1895b449665b8680527654, type: 2}
+  - {fileID: 11400000, guid: 166d51b022996fc469d0100be6a2c6ca, type: 2}
+  - {fileID: 11400000, guid: 467c9708be59291449a2eec531cd70c7, type: 2}
+  - {fileID: 11400000, guid: 7bc6d643a5ada624e80aa2d2669daed9, type: 2}
+  ColoredTileHeight: 0.175
+  BaseTileHeight: 0.2
+  BaseTileHighlightTime: 0.2
+  TileBorderLength: 1
+  TileWidth: 1.72
+  TileSpawnTime: 0.2
+  SelectedTileHeightOffset: 0.25
+  SelectTime: 0.25
+  MoveHeight: 1
+  TimeBetweenTilesMove: 0.075
+  TimeToMoveTile: 0.2
+  SpeedMultiplierPerMove: 0.3
+  TimeBetweenDestroy: 0.08
+  DestroyTileTime: 0.14
+  DestroyLastTileDelay: 0.24
+  DestroyLastTileTime: 0.5
+  DestroyLastTileHeightOffset: -0.1
+  DestroyLastTileEndSize: 0.185
+  DestroyLastTileWidthPerScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0.01
+      value: 0.73
+      inSlope: -24.500002
+      outSlope: -24.500002
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.03
+      value: 0.24
+      inSlope: -7.2334027
+      outSlope: -7.2334027
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.6923311
+    - serializedVersion: 3
+      time: 0.05
+      value: 0.14
+      inSlope: -3.1154943
+      outSlope: -3.1154943
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 1
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.1
+      value: 0.07
+      inSlope: -0.7109331
+      outSlope: -0.7109331
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 1
+    - serializedVersion: 3
+      time: 0.13968652
+      value: 0.042782757
+      inSlope: -0.95040435
+      outSlope: -1.1465762
+      tangentMode: 1
+      weightedMode: 0
+      inWeight: 1
+      outWeight: 0.8234524
+    - serializedVersion: 3
+      time: 0.185
+      value: 0
+      inSlope: -1.0007206
+      outSlope: -1.0007206
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.97101355
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
